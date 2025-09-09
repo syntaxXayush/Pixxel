@@ -18,19 +18,19 @@ Pixxel is a powerful AI-powered photo editor that allows users to **resize, crop
 ## 📸 Screenshots  
 
 ### Landing Page  
-![s1](./public/s1.png)  
+![s1](./public/ss1.png)  
 
 ### Features
-![s2](./public/s2.png)  
+![s2](./public/ss2.png)  
 
 ### Dashboard
-![s2](./public/s3.png) 
+![s2](./public/ss3.png) 
 
 ### Editor Workspace  
-![s3](./public/s4.png)  
+![s3](./public/ss4.png)  
 
 ### Pricing Page  
-![s4](./public/s5.png)  
+![s4](./public/ss5.png)  
 
 ---
 
